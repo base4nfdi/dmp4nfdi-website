@@ -17,9 +17,9 @@ abstract: 'DMP4NFDI will be present at the *3rd Base4NFDI User Conference - UC4B
 
 # Talk start and end times.
 #   End time can optionally be hidden by prefixing the line with `#`.
-date: 2026-11-24T10:30:00Z
-date_end: 2026-11-25T16:00:00Z
-all_day: false
+date: 2026-11-24T00:00:00Z
+date_end: 2026-11-25T00:00:00Z
+all_day: true
 
 # Schedule page publish date (NOT talk date).
 publishDate: 2026-01-01T00:00:00Z
