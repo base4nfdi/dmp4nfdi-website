@@ -40,24 +40,25 @@ sections:
         
         Submissions are now open. -->
         
-        We look forward to your application!     
+        <!-- We look forward to your application!
         
         **Deadline**: November 23, 2026 
-
-        <!--
-        Next Call: Autumn 2026
-        -->
+        
+        Next Call: Spring 2027 -->
+      
       text: |
         
-        Our 3rd call for incubators is **now open**.
+        <!-- Our 3rd call for incubators is **now open**.  
         
-        To propose an incubator project, please complete the short application template outlining your goals, team, and expected outcomes, and **submit the template by November 23**.
+        To propose an incubator project, please complete the short application template outlining your goals, team, and expected outcomes, and **submit the template by November 23**. -->
         
-        <!-- Our **next call for incubator projects** will open on **26 October**. To apply, please complete the short application template outlining your goals, team, and expected outcomes. -->
+        We open the call for incubator projects twice a year. The next call will be announced in spring 2027.
+        
+        To apply, please complete the short application template outlining your goals, team, and expected outcomes. 
 
         **Download the Template:** <a href="/files/DMP4NFDI-incubator-template-application.odt" target="_blank" rel="noopener">.odt</a> | <a href="/files/DMP4NFDI-incubator-template-application.docx" target="_blank" rel="noopener">.docx</a> | <a href="/files/DMP4NFDI-incubator-template-application.pdf" target="_blank" rel="noopener">.pdf</a>    
         
-        Send your submissions (PDF) to **[dmp4nfdi@lists.nfdi.de](mailto:dmp4nfdi@lists.nfdi.de)**.
+        <!--Send your submissions (PDF) to **[dmp4nfdi@lists.nfdi.de](mailto:dmp4nfdi@lists.nfdi.de)**.-->
 
         Do you already have ideas for an incubator? <a href="/contact/" target="_blank" rel="noopener">Get in touch</a> in advance to discuss it with us. We’re happy to support you in shaping your project idea!              
          
