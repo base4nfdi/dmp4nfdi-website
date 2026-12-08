@@ -1,6 +1,6 @@
 ---
-title: Training Materials 
-summary: NFDI DMP & RDMO Training Materials
+title: Training Resources 
+summary: NFDI DMP & RDMO Training Resources
 date: 2026-12-01
 show_lastmod: false
 type: book
@@ -10,7 +10,7 @@ type: book
 
 ## DMP4NFDI Training Materials & Guides
 
-Training materials developed directly by the DMP4NFDI project team.
+Training resources on Data Management Plans (DMPs) and RDMO, developed by the DMP4NFDI project team
 
 <div class="dmp4nfdi-material-card-grid">
         <h3><a href="https://doi.org/10.5281/zenodo.15771036" target="_blank">DMP4NFDI Train-the-Trainer Concept on Data Management Plans and RDMO</a></h3>
@@ -22,8 +22,8 @@ Training materials developed directly by the DMP4NFDI project team.
         <div class="material-types-badges">
           <span class="material-type-badge">Guideline</span>
         </div>
-        <p class="material-description">This training guideline provides trainers conducting introductory workshops on Data Management Plans (DMP) with a step-by-step approach to planning and running an effective session, ensuring participants leave with a solid understanding of DMP fundamentals. It also includes a teaching script example, with learning objectives and a suggested duration.</p>
-        <h3><a href="https://liascript.github.io/course/?https://raw.githubusercontent.com/MUebachs/RDMTraining4NFDI_Hybrid-Event-Research_Data_Management_for-NFDI_Consortia/refs/heads/main/README.md#6" target="_blank">Train-The-Trainer Module on Data Management Plans (DMPs)</a></h3>
+        <p class="material-description">This training guideline provides trainers conducting introductory workshops on DMP with a step-by-step approach to planning and running an effective session, ensuring participants leave with a solid understanding of DMP fundamentals. It also includes a teaching script example, with learning objectives and a suggested duration.</p>
+        <h3><a href="https://liascript.github.io/course/?https://raw.githubusercontent.com/MUebachs/RDMTraining4NFDI_Hybrid-Event-Research_Data_Management_for-NFDI_Consortia/refs/heads/main/README.md#6" target="_blank">Train-The-Trainer Module on Data Management Plans</a></h3>
         <div class="material-types-badges">
           <span class="material-type-badge">Self-learning</span>
         </div>
@@ -38,18 +38,17 @@ Training materials developed directly by the DMP4NFDI project team.
 
 ## NFDI Consortia Training Materials & Guides
 
-Discipline-specific training materials on data management plans (DMPs) and RDMO, developed by NFDI consortia
+Discipline-specific training resources on Data Management Plans (DMPs) and RDMO, developed by NFDI consortia
 
 ### NFDI4Chem
 
-<!-- Ab hier alles ersetzen -->
 
 <div class="nfdi4chem-material-card-grid">
         <h3><a href="https://doi.org/10.5281/zenodo.18349878" target="_blank">DMP Writing Made Easy: A Hands-on Workshop for Chemists</a></h3>
         <div class="material-types-badges">
           <span class="material-type-badge">OER</span>
         </div>
-        <p class="material-description">This Open Educational Resource (OER) is part of the Data Management Plan (DMP) workshop, "DMP Writing Made Easy: A Hands-on Workshop for Chemists," which was developed by the Chemistry Consortium of the National Research Data Infrastructure in Germany (NFDI4Chem). The workshop materials intended for reuse by others consist of a set of slides used during the workshop, including comprehensive speaker notes and additional reading material, a detailed concept for conducting the workshop, and a README file.</p>
+        <p class="material-description">This Open Educational Resource (OER) is part of the data management plan workshop, "DMP Writing Made Easy: A Hands-on Workshop for Chemists," which was developed by the Chemistry Consortium of the National Research Data Infrastructure in Germany (NFDI4Chem). The workshop materials intended for reuse by others consist of a set of slides used during the workshop, including comprehensive speaker notes and additional reading material, a detailed concept for conducting the workshop, and a README file.</p>
 </div>
 
 ### FAIRagro
@@ -59,7 +58,7 @@ Discipline-specific training materials on data management plans (DMPs) and RDMO,
         <div class="material-types-badges">
           <span class="material-type-badge">OER</span>
         </div>
-        <p class="material-description">This is an extensive Open Educational Resource (OER) comprising training materials designed to help plan, create and conduct training events on Research Data Management (RDM) for agrosystem science researchers. The training material is designed as a modular system. You can find a module for Data Management Plan and DMP Tools.</p>
+        <p class="material-description">This is an extensive Open Educational Resource (OER) comprising training materials designed to help plan, create and conduct training events on Research Data Management for agrosystem science researchers. The training material is designed as a modular system. You can find a module for Data Management Plan and DMP Tools.</p>
 </div>
 
 ### NFDI4Microbiota
@@ -69,12 +68,12 @@ Discipline-specific training materials on data management plans (DMPs) and RDMO,
         <div class="material-types-badges">
           <span class="material-type-badge">Workshop slides</span>
         </div>
-        <p class="material-description">During this workshop, three consortia (NFDI4Biodiversity, NFDI4Microbiota and FAIRagro) presented their Data Management Plan (DMP) services. The slides introduce the trainers and their NFDI consortia, explain DMPs, and guide participants through hands-on sessions tailored to their disciplines.</p>
+        <p class="material-description">During this workshop, three consortia (NFDI4Biodiversity, NFDI4Microbiota and FAIRagro) presented their DMP services. The slides introduce the trainers and their NFDI consortia, explain DMPs, and guide participants through hands-on sessions tailored to their disciplines.</p>
         <h3><a href="https://doi.org/10.5281/zenodo.20758777" target="_blank">How to Write a Data Management Plan (DMP)?</a></h3>
         <div class="material-types-badges">
           <span class="material-type-badge">Guideline</span>
         </div>
-        <p class="material-description">This guideline explains how to create, maintain, and publish a Data Management Plan (DMP). It covers funder requirements, templates, tools, collaboration, version control, and publication options.</p>        
+        <p class="material-description">This guideline explains how to create, maintain, and publish a DMP. It covers funder requirements, templates, tools, collaboration, version control, and publication options.</p>        
 </div>
 
 
@@ -111,7 +110,14 @@ Discipline-specific training materials on data management plans (DMPs) and RDMO,
     a.external-link,
     a.external-link:visited,
     a.external-link:hover {
-        color: #4a5568;
-        text-decoration: underline;
+        color: #45556A;
+        text-decoration: underline !important;
     }
+
+    /* Dark mode */
+    .dark a.external-link,
+    .dark a.external-link:visited,
+    .dark a.external-link:hover {
+        color: #ffff; 
+        text-decoration: underline;
     </style>    
