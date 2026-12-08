@@ -40,17 +40,6 @@ Training resources on Data Management Plans (DMPs) and RDMO, developed by the DM
 
 Discipline-specific training resources on Data Management Plans (DMPs) and RDMO, developed by NFDI consortia
 
-### NFDI4Chem
-
-
-<div class="nfdi4chem-material-card-grid">
-        <h3><a href="https://doi.org/10.5281/zenodo.18349878" target="_blank">DMP Writing Made Easy: A Hands-on Workshop for Chemists</a></h3>
-        <div class="material-types-badges">
-          <span class="material-type-badge">OER</span>
-        </div>
-        <p class="material-description">This Open Educational Resource (OER) is part of the data management plan workshop, "DMP Writing Made Easy: A Hands-on Workshop for Chemists," which was developed by the Chemistry Consortium of the National Research Data Infrastructure in Germany (NFDI4Chem). The workshop materials intended for reuse by others consist of a set of slides used during the workshop, including comprehensive speaker notes and additional reading material, a detailed concept for conducting the workshop, and a README file.</p>
-</div>
-
 ### FAIRagro
 
 <div class="fairagro-material-card-grid">
@@ -59,6 +48,26 @@ Discipline-specific training resources on Data Management Plans (DMPs) and RDMO,
           <span class="material-type-badge">OER</span>
         </div>
         <p class="material-description">This is an extensive Open Educational Resource (OER) comprising training materials designed to help plan, create and conduct training events on Research Data Management for agrosystem science researchers. The training material is designed as a modular system. You can find a module for Data Management Plan and DMP Tools.</p>
+</div>
+
+### FAIRmat
+
+<div class="fairmat-material-card-grid">
+        <h3><a href="https://doi.org/10.5281/zenodo.7936477" target="_blank">FAIRmat Guide to Writing a Research Data Management Plan</a></h3>
+        <div class="material-types-badges">
+          <span class="material-type-badge">Guideline</span>
+        </div>
+        <p class="material-description">In this guide, FAIRmat provide you with comprehensive information and practical tips specific to the fields of condensed-matter physics and materials science on creating a DMP that meets the DFG requirements and aligns your research with the FAIR data principles, the DFG code of conduct, and the EU open science policy.</p>
+</div>
+
+### NFDI4Chem
+
+<div class="nfdi4chem-material-card-grid">
+        <h3><a href="https://doi.org/10.5281/zenodo.18349878" target="_blank">DMP Writing Made Easy: A Hands-on Workshop for Chemists</a></h3>
+        <div class="material-types-badges">
+          <span class="material-type-badge">OER</span>
+        </div>
+        <p class="material-description">This Open Educational Resource (OER) is part of the data management plan workshop, "DMP Writing Made Easy: A Hands-on Workshop for Chemists," which was developed by the Chemistry Consortium of the National Research Data Infrastructure in Germany (NFDI4Chem). The workshop materials intended for reuse by others consist of a set of slides used during the workshop, including comprehensive speaker notes and additional reading material, a detailed concept for conducting the workshop, and a README file.</p>
 </div>
 
 ### NFDI4Microbiota
