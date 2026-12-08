@@ -8,7 +8,7 @@ type: book
 ---
 <!-- wenn es mehr Punkte gibt, headings nutzen, die dann rechts im Menu stehen -->
 
-# DMP4NFDI Training Materials & Guides
+## DMP4NFDI Training Materials & Guides
 
 Training materials developed directly by the DMP4NFDI project team.
 
@@ -36,11 +36,11 @@ Training materials developed directly by the DMP4NFDI project team.
 </div>
 
 
-# NFDI Consortia Training Materials & Guides
+## NFDI Consortia Training Materials & Guides
 
 Discipline-specific training materials on data management plans (DMPs) and RDMO, developed by NFDI consortia
 
-## NFDI4Chem
+### NFDI4Chem
 
 <!-- Ab hier alles ersetzen -->
 
@@ -52,7 +52,7 @@ Discipline-specific training materials on data management plans (DMPs) and RDMO,
         <p class="material-description">This Open Educational Resource (OER) is part of the Data Management Plan (DMP) workshop, "DMP Writing Made Easy: A Hands-on Workshop for Chemists," which was developed by the Chemistry Consortium of the National Research Data Infrastructure in Germany (NFDI4Chem). The workshop materials intended for reuse by others consist of a set of slides used during the workshop, including comprehensive speaker notes and additional reading material, a detailed concept for conducting the workshop, and a README file.</p>
 </div>
 
-## FAIRagro
+### FAIRagro
 
 <div class="fairagro-material-card-grid">
         <h3><a href="https://doi.org/10.4126/FRL01-006527953" target="_blank">Research Data Management for Agrosystem Sciences - Modular Training Material for Reuse</a></h3>
@@ -62,7 +62,7 @@ Discipline-specific training materials on data management plans (DMPs) and RDMO,
         <p class="material-description">This is an extensive Open Educational Resource (OER) comprising training materials designed to help plan, create and conduct training events on Research Data Management (RDM) for agrosystem science researchers. The training material is designed as a modular system. You can find a module for Data Management Plan and DMP Tools.</p>
 </div>
 
-## NFDI4Microbiota
+### NFDI4Microbiota
 
 <div class="nfdi4microbiota-material-card-grid">
         <h3><a href="https://doi.org/10.5281/zenodo.23011200" target="_blank">Data Management Planning in Biodata and Life Sciences: Sharing Is Caring</a></h3>

@@ -18,7 +18,7 @@ This section brings together practical resources to help you get started and mak
 
 ✨ Are you looking for support in creating Data Management Plans? Discover the **[DMP services available across the NFDI](/docs/nfdi-overview/#dmp-services-available-across-nfdi-consortia)**.
 
-
+🎓 Looking for training resources? Get inspired by our **[training materials and guidelines](training-material)** to develop your knowledge of DMPs, SMPs, and RDMO.
 
 
 
