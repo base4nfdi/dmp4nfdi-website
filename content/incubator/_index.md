@@ -304,7 +304,7 @@ sections:
               <h4>Cycle 0</h4>        
               <h5>Goal:</h5><p>The aim of this incubator project was to help cultural heritage institutions find the right software solution for organising and presenting their artefacts. To this end, we have developed a decision-making aid comprising two complementary DMP templates. One template is designed from the user's perspective (i.e. collections) to help clarify their requirements and assist in selecting suitable software for collection management. The other template enables collection management products to be described in detail from the provider's perspective, making them comparable for users. This facilitates a matching between software products and users.</p>
               <h5>Duration:</h5><p>December 2024 - September 2025</p>
-              <h5>Results:</h5><p><a href="https://github.com/rdmorganiser/rdmo-catalog/tree/main/shared/NFDI4Culture" target="_blank" rel="noopener noreferrer">NFDI4Culture RDMO Catalog</a></p>         
+              <h5>Results:</h5><p><a href="https://github.com/rdmorganiser/rdmo-catalog/tree/main/shared/NFDI_catalogs/NFDI4Culture" target="_blank" rel="noopener noreferrer">NFDI4Culture RDMO Catalog</a></p>         
             </div>
 
           <div class="usecase-card" data-service="Template Development" data-cycle="Cycle 0" data-nfdi="NFDI4Memory">
